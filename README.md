@@ -2,6 +2,7 @@
 ## PROJECT OVERVIEW
 
 My first hands-on Linux and DevOps project, demonstrating Apache HTTP Server deployment in a VMware Linux environment.
+
 ## Technologies Used
 
 Linux
@@ -10,6 +11,7 @@ HTML5
 CSS3
 VMware Workstation
 GitHub
+
 ## Project Implementation
 
 Configured a Linux virtual machine.
