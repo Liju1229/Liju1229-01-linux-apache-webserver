@@ -1,5 +1,5 @@
 <img width="4032" height="606" alt="image" src="https://github.com/user-attachments/assets/0500f3fa-c55e-4d1c-b0ff-889d9e8bc33d" />
-## PROJECT OVERVIEW 
+## PROJECT OVERVIEW
 
 My first hands-on Linux and DevOps project, demonstrating Apache HTTP Server deployment in a VMware Linux environment.
 ## Technologies Used
