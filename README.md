@@ -3,7 +3,7 @@
 
 My first hands-on Linux and DevOps project, demonstrating Apache HTTP Server deployment in a VMware Linux environment.
 
-##Technologies Used
+## Technologies Used
 
 Linux
 Apache HTTP Server
@@ -12,7 +12,7 @@ CSS3
 VMware Workstation
 GitHub
 
-##Project Implementation
+## Project Implementation
 
 Configured a Linux virtual machine.
 Deployed a custom HTML webpage using Apache.
