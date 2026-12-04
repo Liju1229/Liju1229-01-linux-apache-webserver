@@ -31,5 +31,11 @@ GitHub repository management
 Deploy the website on Azure
 Configure HTTPS
 Learn Docker
+
+## Website Screenshot
+
+<img width="772" height="460" alt="image" src="https://github.com/user-attachments/assets/67f1e374-641b-4811-bea1-4fba28e37d2c" />
+
+
 Explore CI/CD pipelines
 
